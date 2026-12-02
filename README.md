@@ -82,7 +82,9 @@ From the plugin's config menu, or in `~/.claude/settings.json`:
 ```json
 {
   "pluginConfigs": {
-    "localclaude": { "gpu_name": "RTX 4090", "language": "en" }
+    "localclaude@localclaude": {
+      "options": { "gpu_name": "RTX 4090", "language": "en" }
+    }
   }
 }
 ```
@@ -164,7 +166,9 @@ En `~/.claude/settings.json`:
 ```json
 {
   "pluginConfigs": {
-    "localclaude": { "gpu_name": "RTX 3090 Ti", "language": "es" }
+    "localclaude@localclaude": {
+      "options": { "gpu_name": "RTX 3090 Ti", "language": "es" }
+    }
   }
 }
 ```
