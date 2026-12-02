@@ -1,0 +1,6 @@
+{
+  "name": "localclaude",
+  "description": "LocalClaude: see at a glance whether Claude Code runs on your local GPU or in the cloud",
+  "owner": { "name": "ToziGar" },
+  "plugins": [{ "name": "localclaude", "source": "./" }]
+}

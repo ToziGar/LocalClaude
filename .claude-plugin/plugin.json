@@ -1,0 +1,23 @@
+{
+  "name": "localclaude",
+  "version": "0.1.0",
+  "description": "Always-visible band that shows whether Claude Code is running on your local GPU (Ollama) or in the Anthropic cloud",
+  "license": "MIT",
+  "author": { "name": "LuisGar" },
+  "homepage": "https://github.com/ToziGar/LocalClaude",
+  "userConfig": {
+    "gpu_name": {
+      "type": "string",
+      "title": "GPU name",
+      "description": "Label shown in local mode, e.g. RTX 4090",
+      "default": "LOCAL GPU"
+    },
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Band language",
+      "options": ["en", "es"],
+      "default": "en"
+    }
+  }
+}
